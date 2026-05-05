@@ -1,0 +1,37 @@
+.logoBar {
+  padding: var(--space-16) 0;
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.label {
+  text-align: center;
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-8);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 500;
+}
+
+.logos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: var(--space-8);
+}
+
+.logo {
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: rgba(255,255,255,0.18);
+  letter-spacing: -0.02em;
+  transition: color var(--transition-base);
+  cursor: default;
+  user-select: none;
+}
+
+.logo:hover {
+  color: rgba(255,255,255,0.4);
+}
